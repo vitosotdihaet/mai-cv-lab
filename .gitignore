@@ -1,0 +1,6 @@
+.venv
+.vscode
+*.pt
+bone_fracture_binary_yolo
+artifacts
+runs
