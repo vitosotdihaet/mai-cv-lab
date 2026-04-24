@@ -6,6 +6,6 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-После этого можно запустить все ячейки.
+После этого можно запустить все ячейки из `main.ipynb`.
 
 Выполнил Клименко В.М. из М8О-403Б-22
